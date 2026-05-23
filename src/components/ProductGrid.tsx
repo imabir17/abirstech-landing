@@ -34,7 +34,7 @@ export const ProductGrid = () => {
                 <h3 className="text-2xl font-bold text-white tracking-tight">FinFlow</h3>
                 <ExternalLink className="w-5 h-5 text-slate-500 group-hover:text-blue-400 transition-colors" />
               </div>
-              <p className="text-blue-400 text-sm font-medium mt-1">AI-Powered Financial Operations</p>
+              <p className="text-blue-400 text-sm font-medium mt-1">Financial Operations & Management</p>
             </div>
           </div>
           
